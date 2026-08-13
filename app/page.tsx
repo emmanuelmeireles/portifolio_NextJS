@@ -25,29 +25,50 @@ export default function Home() {
         </motion.header>
 
         <main className="space-y-10">
+          <section className="space-y-10">
           <motion.div
-          initial={{ opacity: 0, x: 100 }}
+          initial={{ opacity: 0, x:100 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
-          className="space-y-4"
+          className="space-y-1"
           >
-            <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent from-se-600 via-indigo-500 to-purple-500 text-4xl font-bold to-sky-500 dark:from-blue-400 dark:via-purple-400 dark:to-pink-400"
+            <h1 className="text-4xl font-semibold bg-gradient-to-r from-rose-600 via-indigo-300 too-sky-500 bg-clip-text text-transparent incline-block"
             >Emmanuel Meireles Silva
             </h1>
-            <p className="text-lg text-gray-600 dark:text-gray-400">FullStack Software Developer
+            <p className="text-gray-600 dark:text-gray-400">FullStack Software Developer
             </p>
-            <p className="text-lg text-gray-600 dark:text-gray-500">Pernambuco, BRA
+            <p className="text-gray-600 dark:text-gray-400">Pernambuco, BRA
             </p>
           </motion.div>
 
           <motion.div
-          initial={{ opacity: 0, x: 100 }}
+          initial={{ opacity: 0, x: -100 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+          className="space-y-3"
+          >
+            <h2 className="text-lg font-semibold"> Building Scalable Web Applications (React, Next.js, Node.js) and Mobile Applications (React Native) with a focus on clean code, performance optimization, and user experience.</h2>
+
+            <p className="text-gray-600 text-sm dark:text-gray-400 max-w-2x1"> Passionate about technology, constantly learning and exploring new tools and frameworks to stay up-to-date with the latest trends in software development.
+            
+            <span className="text-black dark:text-white"> Certificaçoes </span> and {"ipsum lorem"}
+            <span className="text-black dark:text-white"> Certificaçoes </span>and {"ipsum lorem"}
+            <span className="text-black dark:text-white"> Certificaçoes </span>and {"ipsum lorem"}
+            <span className="text-black dark:text-white"> Python ans microservices </span>and {"ipsum lorem"}
+            </p>
+            <p className="text-gray-600 text-sm dark:text-gray-400 max-w-2x1"> Passionate about technology, constantly learning and exploring new tools and frameworks to stay up-to-date with the latest trends in software development.
+            </p>
+            
+          </motion.div>
+
+          <motion.div
+          initial={{ opacity: 0, x:-100 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8 }}
           className="flex items-center gap-4"
           >
 
-            <button className="rounded-full bg-gradient-to-r from-rose-400 to-indigo-600 text-white transition- Transform hover:scale-105 duration-300 hover:from-rose-500 hover:to-indigo-700 px-6 py-3"> Resumo
+            <button className="rounded-full bg-gradient-to-r from-rose-400 to-indigo-600 text-white transition- Transform hover:scale-105 duration-300 hover:from-rose-500 hover:to-indigo-700 px-4 py-1"> Resumo
             </button>
 
               <Link href="https://github.com/emmanuelmeireles" className="text-grey-600 dark:text-gray-400 hover:text-Black dark:hover:text-white transition-colors">
@@ -59,29 +80,83 @@ export default function Home() {
               <Link href="https://www.instagram.com/emmanuelmeirelesdev/" className="text-grey-600 dark:text-gray-400 hover:text-Black dark:hover:text-white transition-colors">
                 <FaInstagram className="w-6 h-6" />
               </Link>
-              
-
-            
           </motion.div>
+          </section>
+           
+          <motion.section
+          initial={{ opacity: 0, y:100 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="space-y-8"
+          >
+            <h2 className="text-3xl font-semibold bg-gradient-to-r from-rose-600 via-indigo-500 too-sky-500 bg-clip-text text-transparent incline-block">Experiencias</h2>
 
+            <div className="space-y-2">
+              <div className="flex items-center justify-between">
+                <div className="space-y-1">
+                  <p className="text-sm text-grey-500 dark:text-grey-300">Julho, 2026</p>
+                  <p className="font-medium">Desenvolvedor Frontend</p>
+                  <p className="text-blue-600 dark:text-blue-400">Empresa XYZ</p>
+                </div>
+              </div>
+              <p className="text-grey-600 dark:text-grey-400">
+                Desenvolvimento de aplicações web responsivas e interativas, utilizando tecnologias modernas de frontend.
+              </p>
+            </div>
+          </motion.section>
+
+          <motion.section>
+            <div className="space-y-2">
+              <div className="flex items-center justify-between">
+                <div className="space-y-1">
+                  <p className="text-sm text-grey-500 dark:text-grey-300">Julho, 2026</p>
+                  <p className="font-medium">Desenvolvedor Frontend</p>
+                  <p className="text-blue-600 dark:text-blue-400">Empresa XYZ</p>
+                </div>
+              </div>
+              <p className="text-grey-600 dark:text-grey-400">
+                Desenvolvimento de aplicações web responsivas e interativas, utilizando tecnologias modernas de frontend.
+              </p>
+            </div>
+          </motion.section>
+
+          <motion.section>       
+            <div className="space-y-2">
+              <div className="flex items-center justify-between">
+                <div className="space-y-1">
+                  <p className="text-sm text-grey-500 dark:text-grey-300">Julho, 2026</p>
+                  <p className="font-medium">Desenvolvedor Frontend</p>
+                  <p className="text-blue-600 dark:text-blue-400">Empresa XYZ</p>
+                </div>
+              </div>
+              <p className="text-grey-600 dark:text-grey-400">
+                Desenvolvimento de aplicações web responsivas e interativas, utilizando tecnologias modernas de frontend.
+              </p>
+            </div>
+          </motion.section>
+
+        <motion.section 
+        initial={{ opacity: 0, y:100 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5 }}>
+          <h2 className="text-3xl font-semibold bg-gradient-to-r from-rose-600 via-indigo-500 too-sky-500 bg-clip-text text-transparent incline-block">Educação</h2>
+          <div className="space-y-2">
+            <div className="flex items-center justify-between">
+              <div className="space-y-1">
+                <p className="text-sm text-grey-500 dark:text-grey-300">Julho, 2026</p>
+                <p className="font-medium">Tecnologo em Sistemas Para internet</p>
+                <p className="text-blue-600 dark:text-blue-400">Universidade Católica de Pernambuco</p>
+              </div>
+            </div>
+            <p className="text-grey-600 dark:text-grey-400">
+              Conclusão do curso de Bacharelado em Ciência da Computação, com foco em desenvolvimento de software e tecnologias web.
+            </p>
+          </div>
+        </motion.section>
         </main>
-
-        <footer className="w-full py-6 bg-gray-900 text-white flex flex-col items-center justify-center gap-4">
-          
-          <p className="text-sm text-gray-400">
-        © {new Date().getFullYear()} - Todos os direitos reservados.
-          </p>
-            <div className="flex items-center gap-4">
-        <Link 
-          href="https://github.com/emmanuelmeireles" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          aria-label="GitHub"
-          className="text-gray-400 hover:text-white transition-colors duration-200"
-        >
-          <FaGithub size={24} />
-        </Link>
-      </div>
+        
+      <footer>
+         
       </footer>
 
       </div>
