@@ -69,17 +69,12 @@ export default function Home() {
               transition={{ duration: 0.8 }}
               className="flex items-center gap-4"
             >
-              {/* Botão Integrado: Visualizar em Nova Aba + Download */}
-
               <div className="inline-flex items-center rounded-full bg-gradient-to-r from-rose-400 to-indigo-600 p-[1px] shadow-sm transition-all duration-300 hover:scale-105">
-
-                {/* Visualizar em Nova Aba */}
-                <a
-                  href="/curriculo.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  onClick={() => window.print()}
                   className="inline-flex items-center gap-1.5 rounded-l-full bg-gradient-to-r from-rose-400 to-indigo-600 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-white transition-colors hover:from-rose-500 hover:to-indigo-700"
-                  title="Abrir currículo em outra aba"
+                  title="Imprimir ou salvar currículo como PDF"
                 >
                   <span>Currículo</span>
                   <svg
@@ -99,13 +94,10 @@ export default function Home() {
                       clipRule="evenodd"
                     />
                   </svg>
-                </a>
-
-                {/* Linha Divisoria */}
+                </button>
 
                 <div className="h-4 w-[1px] bg-white/30" />
 
-                {/* Para que o Visualizador Baixe meu curriculo */}
                 <a
                   href="/curriculo.pdf"
                   download="Emmanuel_Meireles_Curriculo.pdf"
